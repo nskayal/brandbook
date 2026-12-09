@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Бриф — AFTER HOURS</title>
+  <link rel="icon" href="assets/ah.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="brief.css">
+  <script type="module" src="brief.js"></script>
+</head>
+<body class="brief-page">
+  <div class="page-shell">
+    <header class="page-header">
+      <a class="logo-link" href="index.html" aria-label="AFTER HOURS — на обложку"><img class="ah-logo" src="assets/ah.svg" width="79" height="52" alt=""></a>
+      <a class="back-link" href="index.html">↖ На обложку</a>
+    </header>
+    <nav class="steps" aria-label="Этапы брендбука">
+      <span class="step is-current" aria-current="step">01 / Бриф</span>
+      <span class="step">02 / Шрифты</span>
+      <span class="step">03 / Цвет</span>
+      <span class="step">04 / Итог</span>
+    </nav>
+
+    <main>
+      <section class="brief-overview" aria-labelledby="brief-title">
+        <div class="brief-intro">
+          <div><p class="eyebrow">01 / СНАЧАЛА — ИДЕЯ</p><h1 id="brief-title">Бриф<span aria-hidden="true">✳</span></h1></div>
+          <div class="brief-description"><p class="brief-lead">Музыка продолжается.<br>Город может подождать.</p><p>AFTER HOURS — независимое музыкальное пространство. Магазин винила, listening bar и площадка для камерных событий. Здесь находят редкие пластинки, слушают новые имена и остаются ради звука.</p></div>
+        </div>
+
+        <dl class="brief-facts">
+          <div><dt><span>(1)</span> Идея</dt><dd>Слушать, открывать, коллекционировать. Встречаться на DJ-сетах, камерных выступлениях и разговаривать о музыке.</dd></div>
+          <div><dt><span>(2)</span> Аудитория</dt><dd data-field="audience">Люди 20–35 лет: слушатели электронной и альтернативной музыки, коллекционеры винила, гости локальных событий, дизайнеры и все, кому близка современная культура.</dd></div>
+          <div><dt><span>(3)</span> Цель</dt><dd data-field="goal">Делать независимую музыкальную культуру ближе и создавать сообщество вокруг внимательного прослушивания.</dd></div>
+          <div><dt><span>(4)</span> Характер</dt><dd data-field="character">Ночной, независимый, экспериментальный. Тактильный, атмосферный, уверенный и неформальный.</dd></div>
+          <div><dt><span>(5)</span> Визуальный<br class="desktop-break"> язык</dt><dd>Белая бумага и насыщенный синий. Фотографии с halftone-растром, округлая плотная типографика, крупные строки и тонкие линейки.</dd></div>
+        </dl>
+        <p class="brief-endnote"><span>VINYL / BAR / EVENTS / COMMUNITY</span><span>НЕЗАВИСИМАЯ КУЛЬТУРА ЗВУКА</span></p>
+      </section>
+
+      <section class="editor" aria-labelledby="editor-title">
+        <div class="section-heading"><p class="eyebrow">02 / ТЕПЕРЬ — ВАША ВЕРСИЯ</p><h2 id="editor-title">Задайте свой ритм.</h2><p>Название и слоган — первые ноты вашего брендбука.</p></div>
+        <div class="editor-grid">
+          <div class="editor-controls">
+            <form id="brand-form" novalidate>
+              <div class="form-field">
+                <label for="name">Название бренда</label>
+                <input id="name" name="name" value="AFTER HOURS" maxlength="64" required autocomplete="off" spellcheck="false" aria-describedby="name-error">
+                <small class="field-error" id="name-error" aria-live="polite"></small>
+              </div>
+              <div class="form-field">
+                <label for="slogan">Слоган</label>
+                <input id="slogan" name="slogan" value="Stay for the sound" maxlength="120" required autocomplete="off" aria-describedby="slogan-error">
+                <small class="field-error" id="slogan-error" aria-live="polite"></small>
+              </div>
+            </form>
+          </div>
+
+          <figure class="preview">
+            <figcaption><span>ВАША ОБЛОЖКА / ПРЕДПРОСМОТР</span><span aria-hidden="true">AH—001</span></figcaption>
+            <div class="preview-art">
+              <div class="preview-topline" aria-hidden="true"><img src="assets/ah.svg" width="40" height="27" alt=""><span>VINYL / BAR / EVENTS</span></div>
+              <div class="preview-composition">
+                <div class="brand-lockup" data-brand>
+                  <div class="brand-heading">
+                    <div class="wordmark" data-name aria-label="AFTER HOURS"><span class="wordmark-line">AFTER</span><span class="wordmark-line">HOURS</span></div>
+                    <svg class="title-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12v76M17 31l66 38M17 69l66-38"/></svg>
+                  </div>
+                  <p class="brandbook-label">BRANDBOOK</p>
+                  <p class="signature"><span class="bracket" aria-hidden="true">[</span><span data-slogan>Stay for the sound</span><span class="bracket" aria-hidden="true">]</span></p>
+                </div>
+                <img class="preview-record" src="assets/record-halftone.png" width="1254" height="1254" alt="" aria-hidden="true">
+              </div>
+              <p class="preview-bottomline" aria-hidden="true">INDEPENDENT SOUND / SIDE A</p>
+            </div>
+          </figure>
+          <div class="editor-actions">
+            <div class="save-row"><p id="save-status" role="status" aria-live="polite">Черновик готов к редактированию</p><button class="text-button" type="button" id="reset">Сбросить черновик</button></div>
+            <p class="storage-note">Сохраняется автоматически в этом браузере. Данные остаются у вас; ссылка не переносит черновик на другое устройство.</p>
+            <div class="next-step"><a class="button" id="next-stage" role="link" aria-disabled="true" tabindex="-1">К выбору шрифтов <span aria-hidden="true">↗</span></a><p id="next-stage-note">Следующий этап готовит команда.</p></div>
+            <noscript><p class="field-error">Для редактирования и сохранения включите JavaScript в браузере.</p></noscript>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="page-footer"><span>AFTER HOURS — INTERACTIVE BRANDBOOK</span><a href="index.html">На обложку ↗</a></footer>
+  </div>
+  <p class="notice" id="notice" role="status" aria-live="polite"></p>
+</body>
+</html>

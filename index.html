@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>AFTER HOURS — интерактивный брендбук</title>
+  <link rel="icon" href="assets/ah.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="home.css">
+  <script type="module" src="home.js"></script>
+</head>
+<body class="home-page">
+  <main class="cover" aria-label="Обложка брендбука">
+    <header class="cover-header">
+      <img class="ah-logo" src="assets/ah.svg" width="79" height="52" alt="AFTER HOURS — AH">
+      <p class="cover-edition">НЕЗАВИСИМОЕ МУЗЫКАЛЬНОЕ ПРОСТРАНСТВО<br>VINYL / BAR / EVENTS</p>
+    </header>
+
+    <div class="cover-grid">
+      <div class="cover-copy">
+        <p class="eyebrow cover-kicker">ХОРОШАЯ МУЗЫКА. СВОИ ЛЮДИ.</p>
+        <div class="brand-lockup cover-brand" data-brand>
+          <div class="brand-heading">
+            <h1 class="wordmark" data-name aria-label="AFTER HOURS"><span class="wordmark-line">AFTER</span><span class="wordmark-line">HOURS</span></h1>
+            <svg class="title-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12v76M17 31l66 38M17 69l66-38"/></svg>
+          </div>
+          <p class="brandbook-label">BRANDBOOK</p>
+          <p class="signature"><span class="bracket" aria-hidden="true">[</span><span data-slogan>Stay for the sound</span><span class="bracket" aria-hidden="true">]</span></p>
+        </div>
+        <a class="button cover-action" href="brief.html">Настроить брендбук <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <figure class="record-art">
+        <div class="record-photo">
+          <img src="assets/record-halftone.png" width="1254" height="1254" fetchpriority="high" alt="Виниловая пластинка с крупным синим печатным растром на белом фоне">
+          <span class="record-sticker" aria-hidden="true">33⅓<br><span>RPM</span></span>
+        </div>
+        <figcaption><span>SIDE A — STAY FOR THE SOUND</span><span>AH / 001</span></figcaption>
+      </figure>
+    </div>
+
+    <footer class="cover-footer"><span>МАГАЗИН ВИНИЛА / LISTENING BAR / СОБЫТИЯ</span><span class="footer-mark" aria-hidden="true">✳</span><span>INTERACTIVE BRANDBOOK — VOL. 01</span></footer>
+  </main>
+  <p class="notice" id="notice" role="status" aria-live="polite"></p>
+</body>
+</html>
