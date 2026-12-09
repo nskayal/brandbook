@@ -1,2 +1,2 @@
 # brandbook
-Брендбук AFTER HOURS — учебный интерактивный сайт
+Брендбук AFTER HOURS
