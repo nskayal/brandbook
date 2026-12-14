@@ -19,6 +19,6 @@ export const stages = Object.freeze([
   {id:'home', label:'Обложка', file:'index.html', ready:true},
   {id:'brief', label:'Бриф', file:'brief.html', ready:true},
   {id:'typography', label:'Шрифты', file:'typography.html', ready:true},
-  {id:'color', label:'Цвет', file:'color.html', ready:false},
-  {id:'result', label:'Итог', file:'result.html', ready:false}
+  {id:'color', label:'Цвет', file:'color.html', ready:true},
+  {id:'result', label:'Итог', file:'result.html', ready:true}
 ]);

@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Цвет — AFTER HOURS</title>
+
+  <link rel="icon" href="assets/ah.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="color.css">
+
+  <script type="module" src="color.js"></script>
+</head>
+<body class="color-page stage-page">
+
+  <div class="page-shell">
+
+    <header class="page-header">
+      <a class="logo-link" href="index.html" aria-label="AFTER HOURS — главная">
+        <img class="ah-logo" src="assets/ah.svg" alt="AFTER HOURS">
+      </a>
+
+      <a class="back-link" href="typography.html">← Назад к типографике</a>
+    </header>
+
+    <nav class="steps" aria-label="Этапы брендбука">
+      <a href="brief.html">01 / Бриф</a>
+      <a href="typography.html">02 / Шрифты</a>
+      <span class="is-current" aria-current="step">03 / Цвет</span>
+      <a href="result.html" data-stage="result">04 / Итог</a>
+    </nav>
+
+    <main>
+      <section class="color-intro">
+        <div class="color-heading">
+          <p class="eyebrow">03 / ЦВЕТ — ЧАСТЬ ИДЕНТИЧНОСТИ</p>
+          <h1>Цвет<span class="heading-star">✳</span></h1>
+          <p class="intro-description">
+            Цветовая система задаёт характер AFTER HOURS.
+            Выберите палитру, чтобы увидеть, как она меняет визуальный образ бренда.
+          </p>
+        </div>
+
+        <div class="color-intro-meta">
+          <span>VISUAL IDENTITY</span>
+          <span>PALETTE SYSTEM / 03</span>
+        </div>
+      </section>
+
+      <section class="palette-section" aria-labelledby="palette-title">
+        <div class="section-heading">
+          <p class="eyebrow">01 / ВЫБОР СИСТЕМЫ</p>
+          <h2 id="palette-title">Палитры</h2>
+          <p>Выберите один из трёх вариантов цветового решения.</p>
+        </div>
+
+        <div class="palette-list">
+
+          <button class="palette-option" type="button" data-palette="blue-static" aria-pressed="false">
+            <span class="palette-option-top">
+              <span class="palette-number">01</span>
+              <span class="palette-name">Blue Static</span>
+              <span class="palette-status">SELECT</span>
+            </span>
+            <span class="palette-swatches" aria-hidden="true">
+              <span style="--swatch:#FFFFFF"></span>
+              <span style="--swatch:#2444F5"></span>
+              <span style="--swatch:#465AB0"></span>
+            </span>
+            <span class="palette-description">Чистая графика, контраст и визуальная точность.</span>
+          </button>
+
+          <button class="palette-option" type="button" data-palette="acid-tape" aria-pressed="false">
+            <span class="palette-option-top">
+              <span class="palette-number">02</span>
+              <span class="palette-name">Acid Tape</span>
+              <span class="palette-status">SELECT</span>
+            </span>
+            <span class="palette-swatches" aria-hidden="true">
+              <span style="--swatch:#E8E6E3"></span>
+              <span style="--swatch:#111111"></span>
+              <span style="--swatch:#E8EF9A"></span>
+            </span>
+            <span class="palette-description">Приглушённая основа и кислотный акцент.</span>
+          </button>
+
+          <button class="palette-option" type="button" data-palette="ultraviolet-noise" aria-pressed="false">
+            <span class="palette-option-top">
+              <span class="palette-number">03</span>
+              <span class="palette-name">Ultraviolet Noise</span>
+              <span class="palette-status">SELECT</span>
+            </span>
+            <span class="palette-swatches" aria-hidden="true">
+              <span style="--swatch:#100A23"></span>
+              <span style="--swatch:#F2EDFF"></span>
+              <span style="--swatch:#956BFF"></span>
+            </span>
+            <span class="palette-description">Тёмная основа и выразительный фиолетовый цвет.</span>
+          </button>
+
+        </div>
+      </section>
+
+      <section class="color-details" aria-labelledby="details-title">
+        <div class="section-heading">
+          <p class="eyebrow">02 / ЦВЕТОВЫЕ РОЛИ</p>
+          <h2 id="details-title">Система цвета</h2>
+          <p>Каждый оттенок выполняет определённую функцию в фирменном стиле.</p>
+        </div>
+
+        <div class="color-swatches" id="color-swatches" aria-live="polite"></div>
+      </section>
+
+      <section class="color-preview" aria-labelledby="preview-title">
+        <div class="section-heading">
+          <p class="eyebrow">03 / ПРИМЕНЕНИЕ</p>
+          <h2 id="preview-title">Визуальный образ</h2>
+          <p>Предварительный просмотр выбранной палитры на элементах бренда.</p>
+        </div>
+
+        <div class="live-preview" id="live-preview">
+          <div class="preview-top">
+            <span>AFTER HOURS / BRAND SYSTEM</span>
+            <span>PREVIEW — 01</span>
+          </div>
+
+          <div class="brand-lockup" data-brand>
+            <div class="brand-heading">
+              <h3 class="wordmark" data-name>AFTER HOURS</h3>
+            </div>
+            <p class="signature">
+              <span class="bracket">[</span>
+              <span data-slogan>Stay for the sound</span>
+              <span class="bracket">]</span>
+            </p>
+          </div>
+
+          <div class="preview-bottom">
+            <p>LISTENING SPACE / INDEPENDENT MUSIC CULTURE</p>
+            <button type="button" class="preview-button">STAY FOR THE SOUND <span>↗</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="color-navigation">
+        <p class="eyebrow">04 / СЛЕДУЮЩИЙ ЭТАП</p>
+        <div class="navigation-bottom">
+          <p id="next-stage-note">После выбора палитры можно перейти к итоговым макетам.</p>
+          <a class="button" id="next-stage" href="result.html" aria-disabled="true" tabindex="-1">
+            Итоговые макеты <span>→</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="page-footer">
+      <span>AFTER HOURS</span>
+      <span>STAY FOR THE SOUND</span>
+      <span>2026</span>
+    </footer>
+
+  </div>
+
+  <p class="notice" id="notice" role="status" aria-live="polite"></p>
+
+</body>
+</html>
