@@ -1,0 +1,9 @@
+{
+  "name": "after-hours-brandbook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.cjs",
+    "test": "node tests/checks.mjs"
+  }
+}
