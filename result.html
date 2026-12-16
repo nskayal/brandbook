@@ -1,0 +1,256 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Итог — AFTER HOURS</title>
+
+  <link rel="icon" href="assets/ah.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="result.css">
+
+  <script type="module" src="result.js"></script>
+</head>
+
+<body class="result-page stage-page">
+
+  <div class="page-shell">
+
+    <header class="page-header">
+      <a class="logo-link" href="index.html" aria-label="AFTER HOURS — главная">
+        <img class="ah-logo" src="assets/ah.svg" alt="AFTER HOURS">
+      </a>
+
+      <a class="back-link" href="color.html">← Назад к цвету</a>
+    </header>
+
+    <nav class="steps" aria-label="Этапы брендбука">
+      <a href="brief.html">01 / Бриф</a>
+      <a href="typography.html">02 / Шрифты</a>
+      <a href="color.html">03 / Цвет</a>
+      <span class="is-current" aria-current="step">04 / Итог</span>
+    </nav>
+
+    <main>
+
+      <!-- Вступление -->
+      <section class="result-intro">
+        <div>
+          <p class="eyebrow">04 / ФИНАЛЬНАЯ СБОРКА</p>
+          <h1>Итог<span class="heading-star">✳</span></h1>
+
+          <p class="intro-description">
+            Все элементы фирменного стиля объединяются
+            в единую визуальную систему. Здесь можно
+            посмотреть, как бренд AFTER HOURS выглядит
+            на готовых носителях.
+          </p>
+        </div>
+
+        <div class="result-intro-meta">
+          <span>FINAL BRAND IDENTITY</span>
+          <span>APPLICATION / 04</span>
+        </div>
+      </section>
+
+      <!-- Сводка настроек -->
+      <section class="brand-summary">
+        <div class="section-heading">
+          <p class="eyebrow">01 / СОБРАННАЯ СИСТЕМА</p>
+          <h2>Параметры бренда</h2>
+          <p>Настройки, выбранные на предыдущих этапах.</p>
+        </div>
+
+        <div class="summary-grid">
+
+          <div class="summary-item">
+            <span class="summary-label">НАЗВАНИЕ</span>
+            <strong id="summary-name">AFTER HOURS</strong>
+          </div>
+
+          <div class="summary-item">
+            <span class="summary-label">ШРИФТ</span>
+            <strong id="summary-font">Nunito</strong>
+          </div>
+
+          <div class="summary-item">
+            <span class="summary-label">НАСЫЩЕННОСТЬ</span>
+            <strong id="summary-weight">1000</strong>
+          </div>
+
+          <div class="summary-item">
+            <span class="summary-label">ПАЛИТРА</span>
+            <strong id="summary-palette">Blue Static</strong>
+          </div>
+
+        </div>
+
+        <div class="summary-colors" id="summary-colors"></div>
+      </section>
+
+      <!-- Переключение композиций -->
+      <section class="layout-section">
+        <div class="section-heading">
+          <p class="eyebrow">02 / КОМПОЗИЦИОННОЕ РЕШЕНИЕ</p>
+          <h2>Варианты макетов</h2>
+          <p>Выберите композицию. Оба носителя обновятся одновременно.</p>
+        </div>
+
+        <div class="layout-controls" role="group" aria-label="Выбор композиции">
+
+          <button
+            class="layout-button"
+            id="layout-poster"
+            type="button"
+            data-layout="poster"
+            aria-pressed="true">
+            <span>01</span>
+            Композиция A
+          </button>
+
+          <button
+            class="layout-button"
+            id="layout-alternate"
+            type="button"
+            data-layout="alternate"
+            aria-pressed="false">
+            <span>02</span>
+            Композиция B
+          </button>
+
+        </div>
+      </section>
+
+      <!-- Готовые носители -->
+      <section class="artworks-section" aria-labelledby="artworks-title">
+
+        <div class="section-heading">
+          <p class="eyebrow">03 / ПРИМЕНЕНИЕ ФИРМЕННОГО СТИЛЯ</p>
+          <h2 id="artworks-title">Готовые макеты</h2>
+          <p>Два примера использования визуальной системы AFTER HOURS.</p>
+        </div>
+
+        <div class="result-artworks" id="result-artworks">
+
+          <!-- Вертикальный постер -->
+          <article class="artwork-item">
+            <div class="artwork-heading">
+              <span>01 / POSTER</span>
+              <span>PRINT FORMAT</span>
+            </div>
+
+            <div class="poster artwork poster-a" data-brand>
+
+              <div class="poster-top">
+                <span>AFTER HOURS</span>
+                <span>AH / 001</span>
+              </div>
+
+              <div class="poster-main">
+                <div class="brand-lockup poster-lockup" data-brand>
+                  <div class="brand-heading">
+                    <h2 class="wordmark" data-name>AFTER HOURS</h2>
+                  </div>
+
+                  <p class="signature">
+                    <span class="bracket">[</span>
+                    <span data-slogan>Stay for the sound</span>
+                    <span class="bracket">]</span>
+                  </p>
+                </div>
+
+                <div class="poster-image">
+                  <img
+                    src="assets/record-halftone.png"
+                    alt="Виниловая пластинка с синим печатным растром">
+                </div>
+              </div>
+
+              <div class="poster-bottom">
+                <span>VINYL / BAR / EVENTS</span>
+                <span>STAY FOR THE SOUND ↗</span>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- Квадратная социальная карточка -->
+          <article class="artwork-item">
+            <div class="artwork-heading">
+              <span>02 / SOCIAL CARD</span>
+              <span>SQUARE FORMAT</span>
+            </div>
+
+            <div class="social-card artwork card-a" data-brand>
+
+              <div class="social-top">
+                <span>AFTER HOURS</span>
+                <span>AH / 002</span>
+              </div>
+
+              <div class="social-main">
+                <div class="brand-lockup social-lockup" data-brand>
+                  <div class="brand-heading">
+                    <h2 class="wordmark" data-name>AFTER HOURS</h2>
+                  </div>
+
+                  <p class="signature">
+                    <span class="bracket">[</span>
+                    <span data-slogan>Stay for the sound</span>
+                    <span class="bracket">]</span>
+                  </p>
+                </div>
+
+                <div class="social-image">
+                  <img
+                    src="assets/record-halftone.png"
+                    alt="Виниловая пластинка с синим печатным растром">
+                </div>
+              </div>
+
+              <div class="social-bottom">
+                <span>LISTENING SPACE</span>
+                <span>VOL. 01 / 2026</span>
+              </div>
+
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Печать -->
+      <section class="result-export">
+        <div>
+          <p class="eyebrow">04 / ЭКСПОРТ</p>
+          <h2>Готово к использованию</h2>
+          <p>Распечатайте макеты или сохраните их в формате PDF.</p>
+        </div>
+
+        <button class="button" id="print-button" type="button">
+          Печать / PDF <span>↗</span>
+        </button>
+      </section>
+
+      <!-- Навигация -->
+      <section class="result-navigation">
+        <a class="text-button" href="color.html">← Вернуться к палитрам</a>
+        <a class="text-button" href="index.html">На обложку ↗</a>
+      </section>
+
+    </main>
+
+    <footer class="page-footer">
+      <span>AFTER HOURS</span>
+      <span>STAY FOR THE SOUND</span>
+      <span>2026</span>
+    </footer>
+
+  </div>
+
+  <p class="notice" id="notice" role="status" aria-live="polite"></p>
+
+</body>
+</html>
