@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Типографика — AFTER HOURS</title>
+  <link rel="icon" href="assets/ah.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/nunito.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="common.css">
+  <link rel="stylesheet" href="typography.css">
+  <script type="module" src="typography.js"></script>
+</head>
+<body class="typography-page stage-page">
+  <div class="page-shell">
+    <header class="page-header">
+      <a class="logo-link" href="index.html" aria-label="AFTER HOURS — на обложку">
+        <img class="ah-logo" src="assets/ah.svg" width="79" height="52" alt="">
+      </a>
+      <a class="back-link" href="brief.html">↖ Назад к брифу</a>
+    </header>
+
+    <nav class="steps" aria-label="Этапы брендбука">
+      <a class="step" href="brief.html">01 / Бриф</a>
+      <span class="step is-current" aria-current="step">02 / Шрифты</span>
+      <span class="step" data-stage="color" aria-disabled="true">03 / Цвет</span>
+      <span class="step" data-stage="result" aria-disabled="true">04 / Итог</span>
+    </nav>
+
+    <main>
+      <section class="type-intro" aria-labelledby="typography-title">
+        <div class="intro-copy">
+          <p class="eyebrow">02 / БУКВЫ — ТОЖЕ ЗВУК</p>
+          <h1 id="typography-title">Типографика<span aria-hidden="true">✳</span></h1>
+          <p class="intro-meta">TYPOGRAPHY / AFTER HOURS / 002</p>
+        </div>
+        <div class="intro-aside">
+          <p class="intro-lead">Шрифт задаёт<br>характер музыки.</p>
+          <p>Плотный заголовок, ясный текст и выразительные детали. Выберите начертание и настройте его звучание — брендбук сохранит ваш выбор.</p>
+          <img class="intro-record" src="assets/record-halftone.png" width="1254" height="1254" alt="" aria-hidden="true">
+        </div>
+      </section>
+
+      <section class="type-library" aria-labelledby="type-library-title">
+        <div class="section-topline"><p class="eyebrow">01 / ШРИФТОВОЙ НАБОР</p><p>ТРИ ГОЛОСА ОДНОГО БРЕНДА</p></div>
+        <h2 class="visually-hidden" id="type-library-title">Шрифты бренда</h2>
+        <div class="font-list">
+          <button class="font-row" type="button" data-select-font="nunito" aria-pressed="true" aria-label="Выбрать шрифт Nunito">
+            <span class="font-index">(01) / DISPLAY</span>
+            <span class="font-row-main"><span class="font-row-name">Nunito</span><span class="font-row-example font-nunito" lang="ru">ЗВУК ПОСЛЕ<br>ПОЛУНОЧИ</span></span>
+            <span class="font-row-side">КРУПНЫЕ ЗАГОЛОВКИ<br>ПЛОТНО. УВЕРЕННО.<br>АБВГД / 012345</span>
+            <span class="font-row-select" aria-hidden="true">↗</span>
+          </button>
+          <button class="font-row" type="button" data-select-font="golos" aria-pressed="false" aria-label="Выбрать шрифт Golos Text">
+            <span class="font-index">(02) / BODY</span>
+            <span class="font-row-main"><span class="font-row-name">Golos Text</span><span class="font-row-example font-golos" lang="ru">Останься ради звука.</span></span>
+            <span class="font-row-side">ТЕКСТ И ИНТЕРФЕЙС<br>ЧИСТО. ЧИТАЕМО.<br>АБВГД / 012345</span>
+            <span class="font-row-select" aria-hidden="true">↗</span>
+          </button>
+          <button class="font-row" type="button" data-select-font="unbounded" aria-pressed="false" aria-label="Выбрать шрифт Unbounded">
+            <span class="font-index">(03) / EXPERIMENT</span>
+            <span class="font-row-main"><span class="font-row-name">Unbounded</span><span class="font-row-example font-unbounded" lang="ru">НЕЗАВИСИМЫЙ<br>ЗВУК</span></span>
+            <span class="font-row-side">ЭКСПЕРИМЕНТАЛЬНЫЙ АКЦЕНТ<br>ШИРОКО. СМЕЛО.<br>АБВГД / 012345</span>
+            <span class="font-row-select" aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <p class="library-footnote">ВСЕ ТРИ ШРИФТА ПОДДЕРЖИВАЮТ КИРИЛЛИЦУ И ДОСТУПНЫ ЛОКАЛЬНО. НАЖМИТЕ НА ОБРАЗЕЦ, ЧТОБЫ ВЫБРАТЬ ЕГО.</p>
+      </section>
+
+      <section class="type-editor" aria-labelledby="editor-title">
+        <div class="editor-heading">
+          <p class="eyebrow">02 / ИНТЕРАКТИВНАЯ ПРИМЕРКА</p>
+          <div class="editor-heading-row">
+            <h2 id="editor-title">Свой ритм.</h2>
+            <p>Настройте текст, размер и насыщенность.<br>Результат изменится сразу и останется в черновике.</p>
+          </div>
+        </div>
+
+        <div class="stage-grid">
+          <form id="type-controls" class="control-panel" autocomplete="off">
+            <div class="control-group">
+              <label for="font">Шрифт / семейство</label>
+              <select id="font" name="font">
+                <option value="nunito">Nunito — display</option>
+                <option value="golos">Golos Text — body</option>
+                <option value="unbounded">Unbounded — experimental</option>
+              </select>
+            </div>
+            <div class="control-group">
+              <label for="preview-text">Напишите свою фразу</label>
+              <textarea id="preview-text" name="previewText" rows="3" maxlength="120" spellcheck="false" aria-describedby="preview-error">После полуночи</textarea>
+              <small id="preview-error" class="field-error" role="status" aria-live="polite"></small>
+            </div>
+            <div class="control-group slider-group">
+              <div class="control-label-line"><label for="font-size">Размер</label><output id="size-value" for="font-size">64 PX</output></div>
+              <input id="font-size" name="fontSize" type="range" min="24" max="128" step="2" value="64">
+              <div class="range-ends"><span>24 PX</span><span>128 PX</span></div>
+            </div>
+            <div class="control-group slider-group">
+              <div class="control-label-line"><label for="font-weight">Насыщенность</label><output id="weight-value" for="font-weight">1000</output></div>
+              <input id="font-weight" name="fontWeight" type="range" min="200" max="1000" step="100" value="1000">
+              <div class="range-ends"><span id="weight-min">200 / LIGHT</span><span id="weight-max">1000 / BLACK</span></div>
+            </div>
+            <div class="settings-footer">
+              <p id="save-status" role="status" aria-live="polite">Черновик загружен</p>
+              <button type="button" class="text-button" id="reset-type">Вернуть исходные шрифты ↺</button>
+            </div>
+          </form>
+
+          <div class="live-column">
+            <figure class="type-live">
+              <figcaption><span>ВАША ФРАЗА / ЖИВАЯ ПРОБА</span><span id="sample-family">NUNITO / 64 PX</span></figcaption>
+              <div class="type-stage" aria-label="Предпросмотр введённого текста">
+                <div class="type-stage-top"><span>AH—TYPE / 001</span><span>33⅓ RPM</span></div>
+                <p id="live-sample" class="live-sample">После полуночи</p>
+                <div class="type-stage-bottom"><span>STAY FOR THE SOUND</span><span>↗</span></div>
+              </div>
+            </figure>
+            <figure class="brand-preview">
+              <figcaption><span>ВАШ БРЕНД / ПРЕДПРОСМОТР</span><span>AH—002</span></figcaption>
+              <div class="brand-preview-art">
+                <div class="brand-lockup" data-brand>
+                  <div class="brand-heading">
+                    <div class="wordmark" data-name aria-label="AFTER HOURS"><span class="wordmark-line">AFTER</span><span class="wordmark-line">HOURS</span></div>
+                    <svg class="title-star" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 12v76M17 31l66 38M17 69l66-38"/></svg>
+                  </div>
+                  <p class="brandbook-label">BRANDBOOK</p>
+                  <p class="signature"><span class="bracket" aria-hidden="true">[</span><span data-slogan>Stay for the sound</span><span class="bracket" aria-hidden="true">]</span></p>
+                </div>
+                <img src="assets/record-halftone.png" width="1254" height="1254" alt="" aria-hidden="true">
+              </div>
+              <p class="brand-preview-note">НАЗВАНИЕ И СЛОГАН ВЗЯТЫ ИЗ ВАШЕГО БРИФА. РАЗМЕР РЕГУЛИРУЕТ ТЕКСТОВУЮ ПРОБУ; НАДПИСЬ БРЕНДА ВПИСЫВАЕТСЯ АВТОМАТИЧЕСКИ.</p>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="type-closure" aria-label="Навигация к следующему разделу">
+        <div><p class="eyebrow">СЛЕДУЮЩАЯ СТОРОНА ПЛАСТИНКИ</p><h2>Цвет задаёт<br>настроение<span aria-hidden="true">↗</span></h2></div>
+        <div class="stage-next"><a class="button" id="next-stage" role="link" aria-disabled="true" tabindex="-1">К выбору цвета <span aria-hidden="true">↗</span></a><p id="next-stage-note">Следующий этап готовит команда.</p></div>
+      </section>
+    </main>
+
+    <footer class="page-footer"><span>AFTER HOURS — INTERACTIVE BRANDBOOK</span><a href="index.html">На обложку ↗</a></footer>
+  </div>
+  <p class="notice" id="notice" role="status" aria-live="polite"></p>
+  <noscript><p class="notice">Для настройки типографики включите JavaScript в браузере.</p></noscript>
+</body>
+</html>
