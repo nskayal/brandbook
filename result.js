@@ -108,6 +108,9 @@ function renderLayout() {
 function render() {
   applyPalette();
   renderSummary();
+  for (const field of ['name', 'slogan', 'audience', 'goal', 'character']) {
+    $(`print-brief-${field}`).textContent = draft[field] || defaults[field];
+  }
   renderLayout();
   renderBrand(draft);
   showStorageNotice(storageMessage);

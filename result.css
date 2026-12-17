@@ -420,6 +420,11 @@
 
 /* Печать и PDF */
 
+/* Бриф добавляется только в экспорт, экранный «Итог» не меняется. */
+.print-brief {
+  display: none;
+}
+
 @media print {
   @page {
     size: A4;
@@ -452,6 +457,45 @@
     display: none !important;
   }
 
+  .print-brief {
+    display: block;
+    padding: 8mm 0 0;
+    border-top: 2mm solid #2444f5;
+    color: #141414;
+    font: 11pt/1.5 Golos, Arial, sans-serif;
+    overflow-wrap: anywhere;
+  }
+
+  .print-brief-kicker {
+    margin: 0 0 5mm;
+    font-size: 9pt;
+    font-weight: 700;
+    letter-spacing: .16em;
+  }
+
+  .print-brief h2 {
+    margin: 0 0 9mm;
+    font: 850 32pt/1.05 Nunito, Arial, sans-serif;
+  }
+
+  .print-brief dl {
+    margin: 0;
+  }
+
+  .print-brief dl > div {
+    padding: 4mm 0;
+    border-top: .25mm solid #d5d5d5;
+    break-inside: avoid;
+  }
+
+  .print-brief dt {
+    font-weight: 700;
+  }
+
+  .print-brief dd {
+    margin: 1mm 0 0;
+  }
+
   .artworks-section {
     padding: 0;
     border: 0;
@@ -462,13 +506,13 @@
   }
 
   .result-artworks {
-    display: flex;
-    flex-direction: column;
-    gap: 12mm;
+    display: block;
+    max-width: none;
   }
 
   .artwork-item {
     width: 100%;
+    break-before: page;
     break-inside: avoid;
     page-break-inside: avoid;
   }
@@ -485,6 +529,14 @@
     max-width: 100%;
     min-height: 0;
     margin: 0 auto;
+  }
+
+  .social-main {
+    gap: 3mm;
+  }
+
+  .social-image {
+    max-height: 54mm;
   }
 }
 
